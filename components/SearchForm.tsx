@@ -33,7 +33,10 @@ export default function SearchForm({ onSearch, isLoading }: SearchFormProps) {
     <form onSubmit={handleSubmit} className="w-full max-w-2xl mx-auto">
       <div className="bg-white rounded-lg shadow-lg p-6 space-y-4">
         <div className="space-y-2">
-          <label htmlFor="area" className="flex items-center gap-2 text-sm font-medium text-gray-700">
+          <label
+            htmlFor="area"
+            className="flex items-center gap-2 text-sm font-medium text-gray-700 dark:text-gray-200"
+          >
             <MapPin className="w-4 h-4" />
             エリア
           </label>
@@ -43,14 +46,17 @@ export default function SearchForm({ onSearch, isLoading }: SearchFormProps) {
             value={area}
             onChange={(e) => setArea(e.target.value)}
             placeholder="例: 浦安、新宿"
-            className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+            className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white dark:bg-slate-900 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500"
             required
             disabled={isLoading}
           />
         </div>
 
         <div className="space-y-2">
-          <label htmlFor="time" className="flex items-center gap-2 text-sm font-medium text-gray-700">
+          <label
+            htmlFor="time"
+            className="flex items-center gap-2 text-sm font-medium text-gray-700 dark:text-gray-200"
+          >
             <Clock className="w-4 h-4" />
             時間
           </label>
@@ -58,7 +64,7 @@ export default function SearchForm({ onSearch, isLoading }: SearchFormProps) {
             id="time"
             value={time}
             onChange={(e) => setTime(e.target.value)}
-            className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+            className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white dark:bg-slate-900 text-gray-900 dark:text-gray-100"
             disabled={isLoading}
           >
             {timeOptions.map((t) => (
@@ -70,7 +76,10 @@ export default function SearchForm({ onSearch, isLoading }: SearchFormProps) {
         </div>
 
         <div className="space-y-2">
-          <label htmlFor="genre" className="flex items-center gap-2 text-sm font-medium text-gray-700">
+          <label
+            htmlFor="genre"
+            className="flex items-center gap-2 text-sm font-medium text-gray-700 dark:text-gray-200"
+          >
             <Search className="w-4 h-4" />
             ジャンル（オプション）
           </label>
@@ -80,7 +89,7 @@ export default function SearchForm({ onSearch, isLoading }: SearchFormProps) {
             value={genre}
             onChange={(e) => setGenre(e.target.value)}
             placeholder="例: ランチ、カフェ、イタリアン"
-            className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+            className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white dark:bg-slate-900 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500"
             disabled={isLoading}
           />
         </div>
